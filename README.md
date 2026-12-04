@@ -82,11 +82,12 @@ Assets/WorkSpace/
 本プロジェクトでは、以下の外部アセットを使用しています。  
 ※ 権利保護のため、有料アセットおよび再配布が禁止されているアセット本体は本リポジトリから除外している場合があります。
 
-| アセット名 | 提供元 | ライセンス |
-| :--- | :--- | :--- |
-| [Flexible Color Picker](https://assetstore.unity.com/packages/tools/gui/flexible-color-picker-150497) | Ward Dehairs | Standard Unity Asset Store EULA |
-| [HQ Lion statue](https://assetstore.unity.com/packages/3d/props/exterior/hq-lion-statue-50736) | NOT_Lonely | Standard Unity Asset Store EULA |
-| [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633) | Avionx | Standard Unity Asset Store EULA |
-| [Yughues Free Sand Materials](https://assetstore.unity.com/packages/2d/textures-materials/nature/yughues-free-sand-materials-12964) | Nobiax / Yughues | Standard Unity Asset Store EULA |
-| [lilToon](https://booth.pm/ja/items/3087170) | lilLab (lilxyzw) | MIT License |
-| [ユニティちゃん](https://unity3d.jp/unity-chan/) | Unity Technologies Japan | [ユニティちゃんライセンス条項 3.0](https://unity3d.jp) (`© Unity Technologies Japan/UCL`) |
+
+| アセット名 | 提供元 | ライセンス | リポジトリへの同梱 |
+| :--- | :--- | :--- | :--- |
+| [Flexible Color Picker](https://assetstore.unity.com/packages/tools/gui/flexible-color-picker-150497) | Ward Dehairs | Standard Unity Asset Store EULA | なし |
+| [HQ Lion statue](https://assetstore.unity.com/packages/3d/props/exterior/hq-lion-statue-50736) | NOT_Lonely | Standard Unity Asset Store EULA | なし |
+| [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633) | Avionx | Standard Unity Asset Store EULA | なし |
+| [Yughues Free Sand Materials](https://assetstore.unity.com/packages/2d/textures-materials/nature/yughues-free-sand-materials-12964) | Nobiax / Yughues | Standard Unity Asset Store EULA | なし |
+| [lilToon](https://booth.pm/ja/items/3087170) | lilLab (lilxyzw) | MIT License | あり |
+| [ユニティちゃん](https://unity3d.jp/unity-chan/) | Unity Technologies Japan | [ユニティちゃんライセンス条項 3.0](https://unity3d.jp) (`© Unity Technologies Japan/UCL`) | あり |
