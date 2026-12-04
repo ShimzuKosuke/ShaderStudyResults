@@ -80,7 +80,8 @@ Assets/WorkSpace/
 
 ## 5. 使用アセット・ライセンス情報
 本プロジェクトでは、以下の外部アセットを使用しています。  
-※ 権利保護のため、有料アセットおよび再配布が禁止されているアセット本体は本リポジトリから除外している場合があります。
+※ 権利保護のため、有料アセットおよび再配布が禁止されているアセット本体は本リポジトリから除外している場合があります。  
+※ 除外したアセットは、プリミティブや自作の代替UIに置き換えています。
 
 
 | アセット名 | 提供元 | ライセンス | リポジトリへの同梱 | 備考 |
@@ -89,5 +90,5 @@ Assets/WorkSpace/
 | [HQ Lion statue](https://assetstore.unity.com/packages/3d/props/exterior/hq-lion-statue-50736) | NOT_Lonely | Standard Unity Asset Store EULA | なし |
 | [Skybox Series Free](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633) | Avionx | Standard Unity Asset Store EULA | なし |
 | [Yughues Free Sand Materials](https://assetstore.unity.com/packages/2d/textures-materials/nature/yughues-free-sand-materials-12964) | Nobiax / Yughues | Standard Unity Asset Store EULA | なし |
-| [lilToon](https://booth.pm/ja/items/3087170) | lilLab (lilxyzw) | MIT License | あり |
-| [ユニティちゃん](https://unity3d.jp/unity-chan/) | Unity Technologies Japan | [ユニティちゃんライセンス条項 3.0](https://unity3d.jp) (`© Unity Technologies Japan/UCL`) | あり |
+| [lilToon](https://booth.pm/ja/items/3087170) | lilLab (lilxyzw) | MIT License | あり | 実行ファイルにもライセンスを同梱しています。 |
+| [ユニティちゃん](https://unity3d.jp/unity-chan/) | Unity Technologies Japan | [ユニティちゃんライセンス条項 3.0](https://unity3d.jp) (`© Unity Technologies Japan/UCL`) | あり | 実行ファイルにもライセンスを同梱しています。 |
