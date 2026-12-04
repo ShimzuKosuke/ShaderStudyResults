@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3659bf4963fbff469e1a07ec936f146, type: 3}
+  m_Name: Metal
+  m_EditorClassIdentifier: Assembly-CSharp::ShaderObject
+  shaderName: Metallic
+  shader: {fileID: 4800000, guid: 16c4b7b315370ae41b4b897a8af44dc5, type: 3}
+  description: "\u30E1\u30BF\u30EA\u30C3\u30AF\u30B7\u30A7\u30FC\u30C0\u30FC\u3002\u74B0\u5883\u30DE\u30C3\u30D7\u3092\u7528\u3044\u3066\u91D1\u5C5E\u306E\u8CEA\u611F\u3092\u8868\u73FE\u3059\u308B\u3002\n\u30E1\u30BF\u30EB\u30DE\u30EA\u30AA\u306B\u3082\u4F7F\u308F\u308C\u3066\u3044\u308B\u624B\u6CD5\u3067\u4ED5\u7D44\u307F\u306F\u5358\u7D14\u3060\u304C\u3001\u300C\u306A\u305C\u305D\u3046\u306A\u3063\u3066\u3044\u308B\u306E\u304B\u300D\u3092\u7A81\u304D\u8A70\u3081\u3066\u3044\u304F\u3068\u610F\u5916\u3068\u8907\u96D1\u3067\u3001\u5C11\u3057\u96E3\u3057\u304B\u3063\u305F\u3002"
+  category: 0
+  sharedMaterials:
+  - {fileID: 2100000, guid: eae87371dc4639a41af8de221e6f7aa5, type: 2}
+  postProcessMaterial: {fileID: 0}
+  samplePrefabs:
+  - {fileID: 4733456069421334048, guid: 401bdb2ee2771a6458b721b54b5feb37, type: 3}
+  parameters:
+  - displayName: "\u91D1\u5C5E\u611F"
+    tooltipText: "\u91D1\u5C5E\u306E\u8CEA\u611F\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u53CD\u5C04\u304C\u5F37\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _Metallic
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 1
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.15
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}
+  - displayName: "\u5149\u6CA2\u306E\u8272"
+    tooltipText: "\u5149\u6CA2\u306E\u8272\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002"
+    propertyName: _MetalColor
+    type: 2
+    min: 0
+    max: 1
+    defaultFloat: 1
+    defaultColor: {r: 1, g: 1, b: 1, a: 0}
+    recommendFloat: 0
+    recommendColor: {r: 0.6784314, g: 0.94509804, b: 0.6117647, a: 1}

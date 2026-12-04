@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3659bf4963fbff469e1a07ec936f146, type: 3}
+  m_Name: DepthOfField
+  m_EditorClassIdentifier: Assembly-CSharp::ShaderObject
+  shaderName: "\u88AB\u5199\u754C\u6DF1\u5EA6"
+  shader: {fileID: 4800000, guid: 61c207856986e3b45920982e0c344607, type: 3}
+  description: "\u88AB\u5199\u754C\u6DF1\u5EA6\u30B7\u30A7\u30FC\u30C0\u30FC\u3002\u30AB\u30E1\u30E9\u304B\u3089\u30AA\u30D6\u30B8\u30A7\u30AF\u30C8\u307E\u3067\u306E\u8DDD\u96E2(\u6DF1\u5EA6\u60C5\u5831)\u3092\u3082\u3068\u306B\u3001\u7279\u5B9A\u306E\u7BC4\u56F2\u306E\u30AA\u30D6\u30B8\u30A7\u30AF\u30C8\u306B\u306E\u307F\u30D4\u30F3\u30C8\u3092\u5408\u308F\u305B\u3001\u305D\u308C\u4EE5\u5916\u306B\u307C\u304B\u3057\u51E6\u7406\u3092\u884C\u3046\u3002\n\u3067\u304D\u308B\u3060\u3051\u81EA\u7136\u306A\u307C\u304B\u3057\u3092\u5B9F\u73FE\u3059\u308B\u305F\u3081\u306B\u8A66\u884C\u932F\u8AA4\u3092\u7E70\u308A\u8FD4\u3057\u305F\u3002\u80CC\u666F\u3068\u30D4\u30F3\u30C8\u304C\u5408\u3063\u3066\u3044\u308B\u30AA\u30D6\u30B8\u30A7\u30AF\u30C8\u306E\u5883\u754C\u90E8\u5206\u306E\u7269\u7406\u7684\u306B\u6B63\u3057\u3044\u898B\u305B\u65B9\u3092\u8003\u3048\u308B\u306E\u306B\u82E6\u52B4\u3057\u305F\u3002\n\n<color=#EE0000>\u203B
+    \u74B0\u5883\u7531\u6765\u306E\u539F\u56E0\u306B\u3088\u308A\u3001\u81EA\u4F5C\u30B7\u30A7\u30FC\u30C0\u30FC\u306E\u30AA\u30D6\u30B8\u30A7\u30AF\u30C8\u306B\u306F\u975E\u5BFE\u5FDC\u3067\u3059\u3002</color>"
+  category: 3
+  sharedMaterials: []
+  postProcessMaterial: {fileID: 2100000, guid: 04b36d3dcffa45244960a4129d9d0757, type: 2}
+  samplePrefabs:
+  - {fileID: 1592228794054118731, guid: aa9eb21cafe6ba746b7c0261768cfde7, type: 3}
+  parameters:
+  - displayName: "\u30D4\u30F3\u30C8\u306E\u4F4D\u7F6E(\u8DDD\u96E2)"
+    tooltipText: "\u30D4\u30F3\u30C8\u306E\u4F4D\u7F6E\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u3053\u306E\u5024\u3068\u540C\u3058\u8DDD\u96E2\u306B\u3042\u308B\u30AA\u30D6\u30B8\u30A7\u30AF\u30C8\u306B\u30D4\u30F3\u30C8\u3092\u5408\u308F\u305B\u307E\u3059\u3002"
+    propertyName: _FocusDistance
+    type: 1
+    min: 0
+    max: 20
+    defaultFloat: 5
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.5
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}
+  - displayName: "\u30D5\u30A9\u30FC\u30AB\u30B9\u7BC4\u56F2"
+    tooltipText: "\u30D4\u30F3\u30C8\u304C\u5408\u3063\u3066\u3044\u308B\u4F4D\u7F6E\u304B\u3089\u30DC\u30B1\u304C\u6700\u5927\u5F37\u5EA6\u3078\u9054\u3059\u308B\u307E\u3067\u306E\u9077\u79FB\u7BC4\u56F2(\u6DF1\u3055)\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u30DC\u30B1\u65B9\u306E\u5909\u5316\u304C\u306A\u3060\u3089\u304B\u306B\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _FocusRange
+    type: 1
+    min: 0
+    max: 20
+    defaultFloat: 2
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.3
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}
+  - displayName: "\u307C\u304B\u3057\u91CF"
+    tooltipText: "\u30D4\u30F3\u30C8\u304C\u5916\u308C\u305F\u90E8\u5206\u306B\u304B\u3051\u308B\u307C\u304B\u3057\u91CF\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u5F37\u304F\u5927\u304D\u304F\u30DC\u30B1\u307E\u3059\u3002"
+    propertyName: _BlurRadius
+    type: 1
+    min: 0
+    max: 0.05
+    defaultFloat: 0.01
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.005
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}
+  - displayName: "\u30C7\u30C3\u30C9\u30BE\u30FC\u30F3"
+    tooltipText: "\u30D4\u30F3\u30C8\u4F4D\u7F6E\u306E\u524D\u5F8C\u3067\u30DC\u30B1\u3092\u767A\u751F\u3055\u305B\u306A\u3044\u9818\u57DF\u306E\u7BC4\u56F2\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u30D4\u30F3\u30C8\u9818\u57DF\u304C\u5E83\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _DeadZone
+    type: 1
+    min: 0
+    max: 10
+    defaultFloat: 5
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 1
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}

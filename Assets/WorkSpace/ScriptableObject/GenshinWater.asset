@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3659bf4963fbff469e1a07ec936f146, type: 3}
+  m_Name: GenshinWater
+  m_EditorClassIdentifier: Assembly-CSharp::ShaderObject
+  shaderName: "\u6C34\u9762"
+  shader: {fileID: 4800000, guid: 64bb2d5d86f56814eaacd66782b71321, type: 3}
+  description: "\u30D1\u30FC\u30EA\u30F3\u30CE\u30A4\u30BA\u3067\u6CD5\u7DDA\u3092\u3086\u304C\u3081\u308B\u3053\u3068\u3067\u6CE2\u3092\u8868\u73FE\u3059\u308B\u3002\n\u307E\u305A\u306Fsin\u6CE2\u3067\u7C21\u5358\u306A\u6CE2\u3092\u4F5C\u308A\u3001\u30D0\u30EA\u30E5\u30FC\u30CE\u30A4\u30BA\u3001\n1\u6B21\u5143\u30D1\u30FC\u30EA\u30F3\u30CE\u30A4\u30BA\u30012\u6B21\u5143\u30D1\u30FC\u30EA\u30F3\u30CE\u30A4\u30BA\u3068\n\u5F90\u3005\u306B\u30B9\u30C6\u30C3\u30D7\u30A2\u30C3\u30D7\u3057\u306A\u304C\u3089\u4F5C\u6210\u3057\u305F\u3002"
+  category: 1
+  positionOffset: {x: 0, y: 0, z: 0}
+  sharedMaterials:
+  - {fileID: 2100000, guid: d5f26d7e0a7156545b0e64ee5beb96e4, type: 2}
+  postProcessMaterial: {fileID: 0}
+  samplePrefabs:
+  - {fileID: 6312397085140527539, guid: 773dccc79c84be84e9921a10e6fa5d66, type: 3}
+  parameters:
+  - displayName: "\u6CE2\u306E\u5468\u6CE2\u6570"
+    tooltipText: "\u6CE2\u306E\u5BC6\u5EA6\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u6CE2\u304C\u591A\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _WaveFrequency
+    type: 1
+    min: 0
+    max: 1000
+    defaultFloat: 50
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 30
+    recommendColor: {r: 0, g: 0, b: 0, a: 0}
+  - displayName: "\u6CE2\u306E\u9AD8\u3055"
+    tooltipText: "\u6CE2\u306E\u9AD8\u3055\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u3001\u6CE2\u304C\u9AD8\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _WaveHeight
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 0.04
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.06
+    recommendColor: {r: 0, g: 0, b: 0, a: 0}
+  - displayName: "\u6CE2\u306E\u901F\u3055"
+    tooltipText: "\u6CE2\u306E\u901F\u3055\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u3001\u6CE2\u304C\u901F\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _WaveSpeed
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 0.05
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.03
+    recommendColor: {r: 0, g: 0, b: 0, a: 0}
+  - displayName: "\u900F\u660E\u5EA6\u306E\u3057\u304D\u3044\u5024"
+    tooltipText: "\u6D5C\u4ED8\u8FD1\u306E\u900F\u660E\u5EA6\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u3001\u900F\u660E\u611F\u304C\u5897\u3057\u307E\u3059\u3002"
+    propertyName: _AlphaThreshold
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 0.3
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.17
+    recommendColor: {r: 0, g: 0, b: 0, a: 0}
+  - displayName: "\u7A7A\u306E\u53CD\u5C04"
+    tooltipText: "\u7A7A\u306E\u53CD\u5C04\u306E\u7C97\u3055\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5C0F\u3055\u3044\u307B\u3069\u3001\u6C34\u9762\u306E\u53CD\u5C04\u304C\u5F37\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _Roughness
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 0.03
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.035
+    recommendColor: {r: 0, g: 0, b: 0, a: 0}
+  - displayName: "\u592A\u967D(\u30B9\u30DA\u30AD\u30E5\u30E9)\u306E\u53CD\u5C04"
+    tooltipText: "\u592A\u967D\u306E\u53CD\u5C04\u306E\u7C97\u3055\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5C0F\u3055\u3044\u307B\u3069\u3001\u592A\u967D\u5149\u306E\u53CD\u5C04\u304C\u5F37\u304F\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _Shininess
+    type: 1
+    min: 0
+    max: 128
+    defaultFloat: 96
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 96
+    recommendColor: {r: 0, g: 0, b: 0, a: 0}

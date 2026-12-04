@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3659bf4963fbff469e1a07ec936f146, type: 3}
+  m_Name: Ink
+  m_EditorClassIdentifier: Assembly-CSharp::ShaderObject
+  shaderName: "Ink(\u30C8\u30E9\u30A4\u30D7\u30E9\u30CA\u30FC)"
+  shader: {fileID: 4800000, guid: 530286dcc034ad441a814ee894f28ef5, type: 3}
+  description: "\u30A4\u30F3\u30AF\u30B7\u30A7\u30FC\u30C0\u30FC\u3002Splatoon\u306E\u3001\u30C0\u30E1\u30FC\u30B8\u3092\u53D7\u3051\u305F\u3068\u304D\u306B\u8EAB\u4F53\u306B\u30A4\u30F3\u30AF\u304C\u4ED8\u7740\u3059\u308B\u8868\u73FE\u3092\u518D\u73FE\u3057\u305F\u3002\n\u4E09\u65B9\u5411\u304B\u3089\u30C6\u30AF\u30B9\u30C1\u30E3\u3092\u8CBC\u308A\u4ED8\u3051\u308B(\u30C8\u30E9\u30A4\u30D7\u30E9\u30CA\u30FC\u30DE\u30C3\u30D4\u30F3\u30B0)\u3053\u3068\u3067\u3001\u81EA\u7136\u306A\u30A4\u30F3\u30AF\u306E\u4ED8\u7740\u3092\u8868\u73FE\u3057\u3066\u3044\u308B\u3002\n\u30C8\u30E9\u30A4\u30D7\u30E9\u30CA\u30FC\u30DE\u30C3\u30D4\u30F3\u30B0\u306E\u30A4\u30E1\u30FC\u30B8\u3084\u305D\u308C\u3092\u4F7F\u3063\u305F\u8A08\u7B97\u304C\u306A\u304B\u306A\u304B\u7406\u89E3\u3067\u304D\u305A\u82E6\u52B4\u3057\u305F\u3002"
+  category: 0
+  sharedMaterials:
+  - {fileID: 2100000, guid: bf025864a392e5a4289039395a8e2324, type: 2}
+  - {fileID: 2100000, guid: 350f0f9c09fccc94d94023ba8c7fc973, type: 2}
+  - {fileID: 2100000, guid: 0c51b495ca2f6744bb2e1e43bbf79bb3, type: 2}
+  - {fileID: 2100000, guid: c334672e4670637488b4ac264232b471, type: 2}
+  - {fileID: 2100000, guid: 85b0ce3f4eb2b7f44a6eb619fcbed9f7, type: 2}
+  - {fileID: 2100000, guid: ee37ae166e1f2bc40ba8d78ed6cf56e7, type: 2}
+  - {fileID: 2100000, guid: b97098bf945b7494199dc94b3f9d3ddb, type: 2}
+  - {fileID: 2100000, guid: 9343ca70b08791642a81e410daea825b, type: 2}
+  - {fileID: 2100000, guid: 3979512844096d0449138a7b2f819893, type: 2}
+  - {fileID: 2100000, guid: 1fe43d2fda7aef14d8e248dc110dfadb, type: 2}
+  - {fileID: 2100000, guid: 0661520bda49bfb499650444bae84c82, type: 2}
+  - {fileID: 2100000, guid: 936f91cfd95f313409b8811068b0f3c8, type: 2}
+  - {fileID: 2100000, guid: cfb7e3d2dda982b4c939eb9b415d6fce, type: 2}
+  - {fileID: 2100000, guid: 9bb2239042c67c34faf7d26ac885d47e, type: 2}
+  - {fileID: 2100000, guid: 18858d56d127a8a4f926723d652ca560, type: 2}
+  - {fileID: 2100000, guid: bd53d25802e486f449c3f09b04ae0dc8, type: 2}
+  - {fileID: 2100000, guid: 7f6fae64eab0e7646be1ed967cefaddb, type: 2}
+  - {fileID: 2100000, guid: 9c1e9d7f287ae694bbe96873a33e4c8b, type: 2}
+  - {fileID: 2100000, guid: 217b46929de2970428e6df6b9b41dd7c, type: 2}
+  - {fileID: 2100000, guid: 8e1f25e51d17e7748b3fb02e6c556676, type: 2}
+  - {fileID: 2100000, guid: e970f2c477c029247bf4b926688fb43c, type: 2}
+  - {fileID: 2100000, guid: 5d1776355543e994eac9ac5c1f6bb978, type: 2}
+  - {fileID: 2100000, guid: 46e755b088b1b4c489b051caec872850, type: 2}
+  - {fileID: 2100000, guid: c8a2cf09aa066be45a64b8a04bf9e4af, type: 2}
+  - {fileID: 2100000, guid: b83a17f688b943549a52b4f7383481b4, type: 2}
+  postProcessMaterial: {fileID: 0}
+  samplePrefabs:
+  - {fileID: 8245998942338841894, guid: 83737339c4af04a4d9bcbbaf17c7ce19, type: 3}
+  - {fileID: 2127017493223787150, guid: b380513b8158b5b43b52382f8828b13a, type: 3}
+  - {fileID: 6445443145592941335, guid: 175929f5faf9af54ab491ce3bc72811f, type: 3}
+  parameters:
+  - displayName: "\u30A4\u30F3\u30AF\u306E\u4ED8\u7740\u5EA6"
+    tooltipText: "\u30E2\u30C7\u30EB\u3092\u8986\u3046\u30A4\u30F3\u30AF\u306E\u91CF\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5024\u304C\u5927\u304D\u3044\u307B\u3069\u30E2\u30C7\u30EB\u5168\u4F53\u304C\u30A4\u30F3\u30AF\u306B\u8986\u308F\u308C\u307E\u3059\u3002"
+    propertyName: _DamageValue
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 0.2
+    defaultColor: {r: 0, g: 1, b: 0, a: 0}
+    recommendFloat: 0.2
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}
+  - displayName: "\u30A4\u30F3\u30AF\u306E\u8272"
+    tooltipText: "\u4ED8\u7740\u3057\u305F\u30A4\u30F3\u30AF\u306E\u8272\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002"
+    propertyName: _InkColor
+    type: 2
+    min: 0
+    max: 1
+    defaultFloat: 0
+    defaultColor: {r: 0, g: 1, b: 0, a: 0}
+    recommendFloat: 0
+    recommendColor: {r: 0.284336, g: 0.9245283, b: 0.84628415, a: 1}

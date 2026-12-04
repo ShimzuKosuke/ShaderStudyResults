@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3659bf4963fbff469e1a07ec936f146, type: 3}
+  m_Name: Monochrome
+  m_EditorClassIdentifier: Assembly-CSharp::ShaderObject
+  shaderName: "\u30E2\u30CE\u30AF\u30ED"
+  shader: {fileID: 4800000, guid: f1c6f0406b7ee0e4fb6e1e12425f4647, type: 3}
+  description: "\u30E2\u30CE\u30AF\u30ED\u30B7\u30A7\u30FC\u30C0\u30FC\u3002\u8272\u306E\u52A0\u91CD\u5E73\u5747\u306B\u3088\u308B\u30B0\u30EC\u30FC\u30B9\u30B1\u30FC\u30EB\u5316\u3092\u884C\u3046\u3002\n\u767D\u9ED2\u5316\u3057\u305F\u666F\u8272\u3068\u901A\u5E38\u306E\u666F\u8272\u3092lerp\u3067\u6DF7\u5408\u3059\u308B\u3053\u3068\u3067\u3001\u5F69\u5EA6\u3092\u67D4\u8EDF\u306B\u8ABF\u6574\u3059\u308B\u3053\u3068\u304C\u3067\u304D\u308B\u3002"
+  category: 3
+  sharedMaterials: []
+  postProcessMaterial: {fileID: 2100000, guid: 84ddfcf6b572a4244a53e8fb72bfdc63, type: 2}
+  samplePrefabs:
+  - {fileID: 2650853524208468401, guid: f0e98da67d472e041a8bb3d6dd3e2733, type: 3}
+  parameters:
+  - displayName: "\u30E2\u30CE\u30AF\u30ED\u5EA6"
+    tooltipText: "\u5F69\u5EA6\u306E\u6E1B\u8870\u91CF\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002\u5927\u304D\u3044\u307B\u3069\u767D\u9ED2\u306B\u306A\u308A\u307E\u3059\u3002"
+    propertyName: _Intensity
+    type: 1
+    min: 0
+    max: 1
+    defaultFloat: 1
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 0.2
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}

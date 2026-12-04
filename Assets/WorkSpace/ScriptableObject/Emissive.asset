@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3659bf4963fbff469e1a07ec936f146, type: 3}
+  m_Name: Emissive
+  m_EditorClassIdentifier: Assembly-CSharp::ShaderObject
+  shaderName: "\u767A\u5149"
+  shader: {fileID: 4800000, guid: d2da3d886293e5b48b5b60cdc11ead0f, type: 3}
+  description: "\u30A8\u30DF\u30C3\u30B7\u30D6\u30B7\u30A7\u30FC\u30C0\u30FC\u3002\u57FA\u672C\u8272\u306B\u5BFE\u3057\u3066\u30A8\u30DF\u30C3\u30B7\u30D6\u7528\u306E\u8272\u3092\u8DB3\u3059\u3053\u3068\u3067\u767A\u5149\u3057\u305F\u3088\u3046\u306A\u52B9\u679C\u3092\u51FA\u3059\u3002\n\u8272\u3092\u8DB3\u3059\u3060\u3051\u306E\u975E\u5E38\u306B\u5358\u7D14\u306A\u4ED5\u7D44\u307F\u3002"
+  category: 0
+  positionOffset: {x: 0, y: 0, z: 0}
+  sharedMaterials:
+  - {fileID: 2100000, guid: 9839898837cef8446b29f22aaadcda05, type: 2}
+  postProcessMaterial: {fileID: 0}
+  samplePrefabs:
+  - {fileID: 6421242787333850755, guid: aa32bc96f58d83249ab9cb4048819475, type: 3}
+  parameters:
+  - displayName: "\u767A\u5149\u5F37\u5EA6"
+    tooltipText: "\u767A\u5149\u306E\u5F37\u3055\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002"
+    propertyName: _EmissiveIntensity
+    type: 0
+    min: 0
+    max: 3
+    defaultFloat: 3
+    defaultColor: {r: 0, g: 0, b: 0, a: 0}
+    recommendFloat: 3
+    recommendColor: {r: 1, g: 1, b: 1, a: 1}
+  - displayName: "\u767A\u5149\u8272"
+    tooltipText: "\u767A\u5149\u306E\u8272\u3092\u8ABF\u6574\u3057\u307E\u3059\u3002"
+    propertyName: _EmissiveColor
+    type: 2
+    min: 0
+    max: 10
+    defaultFloat: 1
+    defaultColor: {r: 1, g: 0, b: 0, a: 1}
+    recommendFloat: 0
+    recommendColor: {r: 1, g: 0, b: 0, a: 1}
